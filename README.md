@@ -25,4 +25,4 @@ A web-based simulator that demonstrates file recovery and disk optimization tech
 
 ## Author
 
-Saksham Chauhan
+Sanjoli jain
